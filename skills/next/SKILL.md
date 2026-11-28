@@ -25,3 +25,5 @@ These rules hold in every Pulsework skill, word for word.
 3. From `today.text`, show only the first row in the brief's own order that explicitly needs her and that she has not reported done in this conversation. Preserve its words. Include its goal and drafted step only if the brief explicitly supplies them for that row; do not infer a link from the separate goals or held drafts. If either is missing, say it is not in the brief. Do not show another row as an item or invent one.
 4. After an item, end with exactly: Say when it's done, then ask what to do next again.
 5. If no such row is left, say so in one sentence and list the brief's `still_open` items in its words. Suggest nothing of your own.
+
+If Pulsework answers with ignored, it did not use those fields; do not retry for them.

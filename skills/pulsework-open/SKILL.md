@@ -89,3 +89,5 @@ On her yes, carry out the shown action using her connector, then call `pulsework
 ### h. Work she starts from this morning
 
 If she launches work from the morning ("do the first one"), do it with her. When it is done, run the `pulsework-report` skill with `origin: pulsework_session`.
+
+If Pulsework answers with ignored, it did not use those fields; do not retry for them.

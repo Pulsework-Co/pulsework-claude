@@ -84,3 +84,5 @@ On her yes, carry out the shown action using her connector, then call `pulsework
 - Anything else she says about her day, including what to change: `pulsework_note(text)`. After a requested change, read the revised evening with `pulsework_brief(close)` and show its full text and `input_revision` before accepting "save it". If the revised draft is pending or its revision is null, wait for a complete draft and show it first.
 
 On "save it", call `pulsework_approve_day(local_day, input_revision)` with the revision from the last `hand_up(close)` or `brief` whose evening draft she read. Never save without her saying so. Never save after she requests a change until `pulsework_note` has kept her change and the revised draft has come back and been shown to her. Never substitute a new revision for the one she read. If the tool answers `stale`, show its current draft and wait for a new "save it"; do not retry approval on your own.
+
+If Pulsework answers with ignored, it did not use those fields; do not retry for them.

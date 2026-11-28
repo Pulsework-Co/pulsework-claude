@@ -130,3 +130,5 @@ Tell her, in three lines, what happens tomorrow morning: the day open run reads 
 ### i. On a company plan
 
 When a Claude connection runs through its local helper rather than the connector, say once, in these words: "Your company's Claude administrator can see and turn off this helper." Say nothing more about it, and give no advice about her administrator.
+
+If Pulsework answers with ignored, it did not use those fields; do not retry for them.
