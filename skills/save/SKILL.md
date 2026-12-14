@@ -52,11 +52,11 @@ A source that is not connected is named in `where_i_looked` as not reachable, on
 
 ### d. Recall asks
 
-If the brief carried `recall` asks, look for each one by its words. Add what you found to `threads`, naming its `matter_id`. If nothing was found, say so in `where_i_looked`.
+If the brief carried `recall` asks, look for each one by its words. For each ask, add its `matter_id` and `found` (true or false) to `recall_results` on the hand-up call. When you find something, add an ordinary line to `threads` in the same form as any other thread line. Keep IDs and the word "Recall" out of `threads` and `where_i_looked`. When one or more asks find nothing, add at most one plain sentence at the end of `where_i_looked` with the count and no IDs: "I also looked for news on three older items and found none." For one, say "on one older item".
 
 ### e. Hand up
 
-Call `pulsework_hand_up(close, since, items_read, sections, day)`, with `since` from the brief, `items_read` as the number of messages, threads, events and files you read, and the sections above.
+Call `pulsework_hand_up(close, since, items_read, sections, day)`, with `since` from the brief, `items_read` as the number of messages, threads, events and files you read, and the sections above, with `recall_results` for any recall asks.
 
 Before making that call, measure the sections as Pulsework will. Each section's text is at most 2,048 bytes in UTF-8, and the whole `sections` object, written as JSON, is at most 16,000 bytes. Count bytes, including the JSON encoding of the whole object. A letter with an accent, a name in another script or an emoji can take more than one byte. If a section or the whole is over, shorten `threads` first, then `people`, dropping whole lines from the end, never cutting inside a quote. Keep `headline`, `asks_of_her`, `decisions` and `where_i_looked` whole: never drop a line from them and never shorten them. To make the whole fit, these are the only two sections you shorten. If one of the four kept whole is over its own 2,048 bytes, or the whole is still over with `threads` and `people` shortened to nothing, do not send it.
 
