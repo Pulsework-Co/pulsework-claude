@@ -1,31 +1,30 @@
 # Pulsework for Claude
 
 Pulsework writes your morning and your evening from your real day. Your morning in Claude is the same morning as the email and Today.
-Your Claude reads your Slack, mail, calendar and the folders you choose, and hands Pulsework a short digest with quotes.
+Your Claude reads the connections and folders already available to it, except any you leave out, and hands Pulsework a short digest with quotes.
 Pulsework writes the morning and the evening from it, and you read and answer them here, in Claude.
 
 ## Add it and connect
 
 1. In Claude, open Customize, then Plugins, then Add marketplace, and enter `Pulsework-Co/pulsework-claude`.
 2. Add the Pulsework plugin, open its Connectors tab and press Connect. If you have no Pulsework account, this step makes one.
-3. Say "set up Pulsework". Your Claude asks a few questions, one at a time, and sets up your daily runs.
+3. Say "set up Pulsework". Your Claude asks about your work, tells you which existing connections it can see, reads them once and sets up your daily runs.
 
 More about Pulsework: https://pulsework.co
 
 ## What leaves your Claude
 
-- The short digest at open and close from Slack, mail, calendar and the folders you choose: quoted lines with who, where and when, who appeared with counts, and what was read.
-- When Claude looks again for an older item, any news is an ordinary line in that digest. If several items have no news, you see at most one sentence about them.
-- The settings you give it in setup: goals (including pasted team and company text), this week's objectives, who you update, meetings, your morning and evening times and time zone, and where to look (including folder paths).
-- Notes and answers you give it.
-- If you leave the switch on in Pulsework Settings, a few lines about work you did with it.
+- A short reading at open and close from the sources your Claude can already reach, except those you leave out: quoted lines with who, where and when, who appeared with counts, what sources were read, and the plugin version and whether the run was scheduled or asked for. The first reading is shown to you section by section; every later reading can be seen and removed on Today.
+- For code and documents, only your own work since the last reading: a pull request title, state and repository; a commit subject; or a document title and one quoted line describing your edit. No code, diff, file contents or document body is sent.
+- The settings you give it in setup: goals, this week's objectives, who you update, meetings, times, time zone, connected sources and folders, and anything you leave out. Say "Stop reading Drive for Pulsework" or name another source in any Pulsework skill to leave it out later.
+- Notes and answers you give it, and, if you leave the switch on in Pulsework Settings, a few lines about work you did with it.
 
 ## What never leaves
 
 - Your conversations.
 - Your Claude memory.
-- Files outside the folders you chose, and anything beyond the quoted lines Pulsework asked for from those folders.
-- Anything you did not ask it to send.
+- Code, diffs, file contents and document bodies; only the quoted lines described above.
+- Sources you left out, and anything you did not ask it to send.
 
 Pulsework never sends a message, a mail or a reply on your behalf.
 
